@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="">
+      <section class="todo__bg">
+        <div class="container">
+          <div class="todo__header">
+            <h1 class="todo__title">TODO</h1>
+            <img
+              src="./src/images/icon-moon.svg"
+              width="21"
+              height="21"
+              alt=""
+            />
+          </div>
+          <div class="input__wrappar container">
+            <input type="checkbox" class="input__checkbox" />
+            <input
+              class="todo__search"
+              type="text"
+              placeholder="Create a new todo…"
+            />
+          </div>
+        </div>
+      </section>
+      <div class="bg__todo__list container">
+        <ul class="todo__list">
+          <li class="todo__item">
+            <div class="todo__item-body">
+              <input type="checkbox" class="todo-check" />
+              <span class="todo__item__complited-title"
+                >Complete online JavaScript course</span
+              >
+            </div>
+          </li>
+          <li class="todo__item">
+            <div class="todo__item-body">
+              <input type="checkbox" class="todo-check" />
+              <span class="todo__item-title">Jog around the park 3x</span>
+            </div>
+          </li>
+          <li class="todo__item">
+            <div class="todo__item-body">
+              <input type="checkbox" class="todo-check" />
+              <span class="todo__item-title">10 minutes meditation</span>
+            </div>
+          </li>
+          <li class="todo__item">
+            <div class="todo__item-body">
+              <input type="checkbox" class="todo-check" />
+              <span class="todo__item-title">Read for 1 hour</span>
+            </div>
+          </li>
+          <li class="todo__item">
+            <div class="todo__item-body">
+              <input type="checkbox" class="todo-check" />
+              <span class="todo__item-title">Pick up groceries</span>
+            </div>
+          </li>
+          <li class="todo__item">
+            <div class="todo__item-body">
+              <input type="checkbox" class="todo-check" />
+              <span class="todo__item-title"
+                >Complete Todo App on Frontend Mentor</span
+              >
+            </div>
+          </li>
+        </ul>
+        <div class="todo__nav">
+          <p>5 items left</p>
+          <div class="todo__pages">
+            <p>All</p>
+            <p>Active</p>
+            <p>Completed</p>
+          </div>
+          <p>Clear Completed</p>
+        </div>
+      </div>
+      <p class="todo__footer">Drag and drop to reorder list</p>
+    </div>
+    <script src="./dist/app.js"></script>
+  </body>
+</html>
