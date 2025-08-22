@@ -60,11 +60,84 @@ input[type="checkbox"] {
   cursor: pointer;
   display: inline-block;
 }
+body {
+  transition: background 0.3s, color 0.3s;
+}
 
-.todo-check:checked {
+body {
+  background: #FAFAFA;
+  color: #494C6B;
+}
+body .todo__bg {
+  background-image: url(./src/images/bg-desktop-light.jpg);
+}
+body .bg__todo__list {
+  background-color: #fff;
+}
+body .todo__search {
+  background-color: #fff;
+  color: #494C6B;
+}
+body .todo__search::placeholder {
+  color: #9495a5;
+}
+body input[type="checkbox"] {
+  border: 1px solid #e3e4f1;
+  background: transparent;
+}
+body .todo__item-title {
+  color: #494c6b;
+}
+body .todo__item__complited-title {
+  color: #d1d2da;
+}
+body .todo__nav p,
+body .todo__footer {
+  color: #9495a5;
+}
+
+body.dark {
+  background: #171823;
+  color: white;
+}
+body.dark .todo__bg {
+  background-image: url(./src/images/bg-desktop-dark.jpg);
+}
+body.dark .bg__todo__list {
+  background-color: #25273c;
+}
+body.dark .todo__search {
+  background-color: #25273c;
+  color: #fff;
+}
+body.dark .todo__search::placeholder {
+  color: #777a92;
+}
+body.dark input[type="checkbox"] {
+  border: 1px solid #393a4b;
+  background: transparent;
+}
+body.dark .todo__item-title {
+  color: #c8cbe7;
+}
+body.dark .todo__item__complited-title {
+  color: #4d5067;
+}
+body.dark .todo__nav p,
+body.dark .todo__footer {
+  color: #5b5e7e;
+}
+
+body:not(.dark) .todo-check:checked {
   background: linear-gradient(135deg, #55ddff, #c058f3);
   border: none;
-  position: relative; 
+  position: relative;
+}
+
+body.dark .todo-check:checked {
+  background: linear-gradient(135deg, #55DDFF 0%, #C058F3 100%);
+  border: none;
+  position: relative;
 }
 
 .todo-check:checked::after {
@@ -118,7 +191,6 @@ input[type="checkbox"] {
 .input__checkbox {
   position: absolute;
   left: 5%;
-  color: #9495a5;
 }
 .todo__search {
   /*FOR INPUT*/
@@ -135,7 +207,6 @@ input[type="checkbox"] {
   color: #9495a5;
 }
 .bg__todo__list {
-  background-color: #fff;
   border-radius: 0.5rem;
   width: 100%;
   margin-top: -8rem;
@@ -151,6 +222,7 @@ input[type="checkbox"] {
 .todo__item {
   border-bottom: 1px solid #e3e4f1;
 }
+
 .todo__item-body {
   padding: 2rem 2.4rem;
   display: flex;
@@ -160,11 +232,9 @@ input[type="checkbox"] {
 .todo__item__complited-title {
   letter-spacing: -0.25px;
   text-decoration: line-through;
-  color: #d1d2da;
 }
 .todo__item-title {
   letter-spacing: -0.25px;
-  color: #494c6b;
 }
 .todo__nav {
   display: flex;
@@ -176,9 +246,7 @@ input[type="checkbox"] {
   padding-left: 2.4rem;
   padding-bottom: 2rem;
 }
-.todo__nav p {
-  color: #9495a5;
-}
+
 .todo__pages {
   display: flex;
   gap: 1.9rem;
@@ -192,6 +260,8 @@ input[type="checkbox"] {
   font-size: 1.4rem;
   letter-spacing: -0.19px;
   text-align: center;
-  color: #9495a5;
   margin-bottom: 5.2rem;
 }
+
+
+
