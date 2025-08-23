@@ -217,6 +217,8 @@ body.dark .todo-check:checked {
   position: relative;
   z-index: 10;
   margin-bottom: 4.9rem;
+  max-height: 450px;
+  overflow-y: auto;
 }
 
 .todo__list {
