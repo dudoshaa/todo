@@ -65,18 +65,19 @@ body {
 }
 
 body {
-  background: #FAFAFA;
-  color: #494C6B;
+  background: #fafafa;
+  color: #494c6b;
 }
 body .todo__bg {
   background-image: url(./src/images/bg-desktop-light.jpg);
 }
 body .bg__todo__list {
   background-color: #fff;
+  box-shadow: 0px 35px 50px -15px #c2c3d680;
 }
 body .todo__search {
   background-color: #fff;
-  color: #494C6B;
+  color: #494c6b;
 }
 body .todo__search::placeholder {
   color: #9495a5;
@@ -105,6 +106,7 @@ body.dark .todo__bg {
 }
 body.dark .bg__todo__list {
   background-color: #25273c;
+  box-shadow: 0px 35px 50px -15px #00000080;
 }
 body.dark .todo__search {
   background-color: #25273c;
@@ -123,6 +125,9 @@ body.dark .todo__item-title {
 body.dark .todo__item__complited-title {
   color: #4d5067;
 }
+body.dark .todo__item {
+  border-bottom: 1px solid #393a4b;
+}
 body.dark .todo__nav p,
 body.dark .todo__footer {
   color: #5b5e7e;
@@ -135,13 +140,13 @@ body:not(.dark) .todo-check:checked {
 }
 
 body.dark .todo-check:checked {
-  background: linear-gradient(135deg, #55DDFF 0%, #C058F3 100%);
+  background: linear-gradient(135deg, #55ddff 0%, #c058f3 100%);
   border: none;
   position: relative;
 }
 
 .todo-check:checked::after {
-  content: ""; 
+  content: "";
   position: absolute;
   top: 50%;
   left: 50%;
@@ -152,7 +157,6 @@ body.dark .todo-check:checked {
   background-repeat: no-repeat;
   transform: translate(-50%, -50%);
 }
-
 
 .container {
   width: 100%;
@@ -229,12 +233,36 @@ body.dark .todo-check:checked {
   align-items: center;
   gap: 2.4rem;
 }
+
+.todo__delete {
+  background-image: url("./src/images/icon-cross.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: transparent;
+  width: 18px;
+  height: 18px;
+  border: none;
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  margin-left: auto;
+}
+
+.todo__item-body:hover .todo__delete {
+  opacity: 1;
+}
+
+.todo__item-body:hover::before {
+  opacity: 1;
+}
 .todo__item__complited-title {
   letter-spacing: -0.25px;
   text-decoration: line-through;
 }
 .todo__item-title {
   letter-spacing: -0.25px;
+  cursor: pointer;
 }
 .todo__nav {
   display: flex;
@@ -252,16 +280,17 @@ body.dark .todo-check:checked {
   gap: 1.9rem;
   align-items: center;
   font-weight: 700;
+  cursor: pointer;
 }
-.todo__pages p:nth-child(1) {
+.todo__clear {
+  cursor: pointer;
+}
+/* .todo__pages p:nth-child(1) {
   color: #3a7cfd;
-}
+} */
 .todo__footer {
   font-size: 1.4rem;
   letter-spacing: -0.19px;
   text-align: center;
   margin-bottom: 5.2rem;
 }
-
-
-

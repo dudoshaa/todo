@@ -21,7 +21,7 @@
             />
           </div>
           <div class="input__wrappar container">
-            <input type="checkbox" class="input__checkbox" />
+            <input id="todoInput" type="checkbox" class="input__checkbox" />
             <input
               class="todo__search"
               type="text"
@@ -31,37 +31,42 @@
         </div>
       </section>
       <div class="bg__todo__list container">
-        <ul class="todo__list">
+        <ul id="todoList" class="todo__list">
           <li class="todo__item">
             <div class="todo__item-body">
               <input type="checkbox" class="todo-check" />
-              <span class="todo__item__complited-title"
+              <span class="todo__item-title"
                 >Complete online JavaScript course</span
               >
+              <button class="todo__delete"></button>
             </div>
           </li>
           <li class="todo__item">
             <div class="todo__item-body">
               <input type="checkbox" class="todo-check" />
               <span class="todo__item-title">Jog around the park 3x</span>
+              <button class="todo__delete"></button>
             </div>
           </li>
           <li class="todo__item">
             <div class="todo__item-body">
               <input type="checkbox" class="todo-check" />
               <span class="todo__item-title">10 minutes meditation</span>
+              <button class="todo__delete"></button>
             </div>
           </li>
           <li class="todo__item">
             <div class="todo__item-body">
               <input type="checkbox" class="todo-check" />
               <span class="todo__item-title">Read for 1 hour</span>
+              <button class="todo__delete"></button>
             </div>
           </li>
           <li class="todo__item">
             <div class="todo__item-body">
               <input type="checkbox" class="todo-check" />
               <span class="todo__item-title">Pick up groceries</span>
+              <button class="todo__delete"></button>
             </div>
           </li>
           <li class="todo__item">
@@ -70,6 +75,7 @@
               <span class="todo__item-title"
                 >Complete Todo App on Frontend Mentor</span
               >
+              <button class="todo__delete"></button>
             </div>
           </li>
         </ul>
@@ -80,11 +86,11 @@
             <p>Active</p>
             <p>Completed</p>
           </div>
-          <p>Clear Completed</p>
+          <p class="todo__clear">Clear Completed</p>
         </div>
       </div>
       <p class="todo__footer">Drag and drop to reorder list</p>
     </div>
-    <script src="./dist/app.js"></script>
+    <script type="module" src="./dist/app.js"></script>
   </body>
 </html>
