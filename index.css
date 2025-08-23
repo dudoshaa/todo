@@ -221,6 +221,23 @@ body.dark .todo-check:checked {
   overflow-y: auto;
 }
 
+.bg__todo__list::-webkit-scrollbar {
+  width: 7px; 
+}
+
+.bg__todo__list::-webkit-scrollbar-track {
+  background: #f0f0f0; 
+  border-radius: 10px;
+}
+
+.bg__todo__list::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #55DDFF 0%, #C058F3 100%);
+  border-radius: 10px;
+}
+
+.bg__todo__list::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+}
 .todo__list {
   margin-bottom: 1.6rem;
 }
