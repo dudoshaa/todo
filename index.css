@@ -222,16 +222,16 @@ body.dark .todo-check:checked {
 }
 
 .bg__todo__list::-webkit-scrollbar {
-  width: 7px; 
+  width: 7px;
 }
 
 .bg__todo__list::-webkit-scrollbar-track {
-  background: #f0f0f0; 
+  background: #f0f0f0;
   border-radius: 10px;
 }
 
 .bg__todo__list::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #55DDFF 0%, #C058F3 100%);
+  background: linear-gradient(135deg, #55ddff 0%, #c058f3 100%);
   border-radius: 10px;
 }
 
@@ -312,4 +312,106 @@ body.dark .todo-check:checked {
   letter-spacing: -0.19px;
   text-align: center;
   margin-bottom: 5.2rem;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 55%;
+  }
+
+  .container {
+    max-width: 90%;
+    padding: 0 1rem;
+  }
+
+  .todo__bg {
+    height: 200px;
+    background-image: url(./src/images/bg-mobile-light.jpg);
+  }
+
+  body.dark .todo__bg {
+    background-image: url(./src/images/bg-mobile-dark.jpg);
+  }
+
+  .todo__title {
+    font-size: 3rem;
+    letter-spacing: 1rem;
+  }
+
+  .todo__header {
+    padding-top: 5rem;
+    margin-bottom: 3rem;
+  }
+
+  .todo__search {
+    padding: 1.8rem 5rem;
+    font-size: 1.6rem;
+  }
+
+  .todo__item-body {
+    padding: 1.6rem;
+    gap: 1.2rem;
+  }
+
+  .todo__nav {
+    flex-direction: column;
+    gap: 1.2rem;
+    padding-bottom: 2.4rem;
+  }
+
+  .todo__footer {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+  }
+
+  .bg__todo__list {
+    margin-top: -6rem;
+    max-height: 380px;
+  }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  html {
+    font-size: 58%;
+  }
+
+  .container {
+    max-width: 80%;
+  }
+
+  .todo__bg {
+    height: 260px;
+    background-image: url(./src/images/bg-tablet-light.jpg);
+  }
+
+  body.dark .todo__bg {
+    background-image: url(./src/images/bg-tablet-dark.jpg);
+  }
+
+  .todo__title {
+    font-size: 3.6rem;
+  }
+
+  .todo__header {
+    padding-top: 6rem;
+    margin-bottom: 4rem;
+  }
+
+  .todo__search {
+    padding: 2rem 6rem;
+  }
+
+  .bg__todo__list {
+    margin-top: -7rem;
+    max-height: 440px;
+  }
+
+  .todo__item-body {
+    padding: 1.8rem 2rem;
+  }
+
+  .todo__footer {
+    font-size: 1.4rem;
+  }
 }
